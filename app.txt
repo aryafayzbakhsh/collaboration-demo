@@ -1,3 +1,4 @@
 
 Collaboration Demo Project
+use Ai in the project
 Version 1.0
